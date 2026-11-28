@@ -1,6 +1,6 @@
 {
-  "last_published_day": 94,
-  "last_published_at": "2026-11-28T08:07:11.042470+09:00",
+  "last_published_day": 95,
+  "last_published_at": "2026-11-29T08:07:11.910904+09:00",
   "history": [
     {
       "day": 1,
@@ -1129,6 +1129,17 @@
       "answer_thread_id": "17957592897302874",
       "answer_detail_thread_id": "18034093556871318",
       "answer_published_at": "2026-11-28T14:07:26.369298+09:00"
+    },
+    {
+      "day": 95,
+      "phrase": "The heater is acting up.",
+      "published_at": "2026-11-29T08:07:11.910904+09:00",
+      "main_thread_id": "18002386263106050",
+      "sub_thread_id": null,
+      "image_url": "https://raw.githubusercontent.com/fluent93/threads-daily-english/master/images/day_095.png",
+      "answer_due_at": "2026-11-29T14:07:00+09:00",
+      "answer_thread_id": null,
+      "answer_detail_thread_id": null
     }
   ],
   "in_progress": null
