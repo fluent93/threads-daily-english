@@ -1,6 +1,6 @@
 {
-  "last_published_day": 95,
-  "last_published_at": "2026-11-29T08:07:11.910904+09:00",
+  "last_published_day": 96,
+  "last_published_at": "2026-11-30T08:07:11.269830+09:00",
   "history": [
     {
       "day": 1,
@@ -1141,6 +1141,17 @@
       "answer_thread_id": "17914877595595628",
       "answer_detail_thread_id": "18020138744747818",
       "answer_published_at": "2026-11-29T14:07:16.146896+09:00"
+    },
+    {
+      "day": 96,
+      "phrase": "I'm swamped right now.",
+      "published_at": "2026-11-30T08:07:11.269830+09:00",
+      "main_thread_id": "17998379619113140",
+      "sub_thread_id": null,
+      "image_url": "https://raw.githubusercontent.com/fluent93/threads-daily-english/master/images/day_096.png",
+      "answer_due_at": "2026-11-30T14:07:00+09:00",
+      "answer_thread_id": null,
+      "answer_detail_thread_id": null
     }
   ],
   "in_progress": null
