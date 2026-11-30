@@ -1,6 +1,6 @@
 {
-  "last_published_day": 96,
-  "last_published_at": "2026-11-30T08:07:11.269830+09:00",
+  "last_published_day": 97,
+  "last_published_at": "2026-12-01T08:07:14.275753+09:00",
   "history": [
     {
       "day": 1,
@@ -1153,6 +1153,17 @@
       "answer_thread_id": "18118992668165155",
       "answer_detail_thread_id": "17998971494844357",
       "answer_published_at": "2026-11-30T14:07:20.818303+09:00"
+    },
+    {
+      "day": 97,
+      "phrase": "I have a lot on my plate.",
+      "published_at": "2026-12-01T08:07:14.275753+09:00",
+      "main_thread_id": "18131570431803081",
+      "sub_thread_id": null,
+      "image_url": "https://raw.githubusercontent.com/fluent93/threads-daily-english/master/images/day_097.png",
+      "answer_due_at": "2026-12-01T14:07:00+09:00",
+      "answer_thread_id": null,
+      "answer_detail_thread_id": null
     }
   ],
   "in_progress": null
