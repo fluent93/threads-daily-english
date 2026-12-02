@@ -1,6 +1,6 @@
 {
-  "last_published_day": 98,
-  "last_published_at": "2026-12-02T08:07:13.878377+09:00",
+  "last_published_day": 99,
+  "last_published_at": "2026-12-03T08:07:14.918413+09:00",
   "history": [
     {
       "day": 1,
@@ -1177,6 +1177,17 @@
       "answer_thread_id": "18654527899017348",
       "answer_detail_thread_id": "18644731333016543",
       "answer_published_at": "2026-12-02T14:07:18.718400+09:00"
+    },
+    {
+      "day": 99,
+      "phrase": "Let's get the ball rolling.",
+      "published_at": "2026-12-03T08:07:14.918413+09:00",
+      "main_thread_id": "18023735717735010",
+      "sub_thread_id": null,
+      "image_url": "https://raw.githubusercontent.com/fluent93/threads-daily-english/master/images/day_099.png",
+      "answer_due_at": "2026-12-03T14:07:00+09:00",
+      "answer_thread_id": null,
+      "answer_detail_thread_id": null
     }
   ],
   "in_progress": null
