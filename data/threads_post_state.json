@@ -1,6 +1,6 @@
 {
-  "last_published_day": 105,
-  "last_published_at": "2026-12-09T08:07:20.034495+09:00",
+  "last_published_day": 106,
+  "last_published_at": "2026-12-10T08:07:14.566853+09:00",
   "history": [
     {
       "day": 1,
@@ -1261,6 +1261,17 @@
       "answer_thread_id": "18115344425231483",
       "answer_detail_thread_id": "18010053998793528",
       "answer_published_at": "2026-12-09T14:07:17.246348+09:00"
+    },
+    {
+      "day": 106,
+      "phrase": "I'm just browsing.",
+      "published_at": "2026-12-10T08:07:14.566853+09:00",
+      "main_thread_id": "17867775792696650",
+      "sub_thread_id": null,
+      "image_url": "https://raw.githubusercontent.com/fluent93/threads-daily-english/master/images/day_106.png",
+      "answer_due_at": "2026-12-10T14:07:00+09:00",
+      "answer_thread_id": null,
+      "answer_detail_thread_id": null
     }
   ],
   "in_progress": null
