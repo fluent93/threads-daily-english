@@ -1,6 +1,6 @@
 {
-  "last_published_day": 106,
-  "last_published_at": "2026-12-10T08:07:14.566853+09:00",
+  "last_published_day": 107,
+  "last_published_at": "2026-12-11T08:07:14.914785+09:00",
   "history": [
     {
       "day": 1,
@@ -1273,6 +1273,17 @@
       "answer_thread_id": "18113470649220569",
       "answer_detail_thread_id": "17922545706466613",
       "answer_published_at": "2026-12-10T14:07:15.763251+09:00"
+    },
+    {
+      "day": 107,
+      "phrase": "I'm looking for something practical.",
+      "published_at": "2026-12-11T08:07:14.914785+09:00",
+      "main_thread_id": "18019932869992218",
+      "sub_thread_id": null,
+      "image_url": "https://raw.githubusercontent.com/fluent93/threads-daily-english/master/images/day_107.png",
+      "answer_due_at": "2026-12-11T14:07:00+09:00",
+      "answer_thread_id": null,
+      "answer_detail_thread_id": null
     }
   ],
   "in_progress": null
