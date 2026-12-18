@@ -1,6 +1,6 @@
 {
-  "last_published_day": 114,
-  "last_published_at": "2026-12-18T08:07:18.895625+09:00",
+  "last_published_day": 115,
+  "last_published_at": "2026-12-19T08:07:17.003711+09:00",
   "history": [
     {
       "day": 1,
@@ -1369,6 +1369,17 @@
       "answer_thread_id": "18036091556683733",
       "answer_detail_thread_id": "18405442633163678",
       "answer_published_at": "2026-12-18T14:07:21.698972+09:00"
+    },
+    {
+      "day": 115,
+      "phrase": "I hope you like it.",
+      "published_at": "2026-12-19T08:07:17.003711+09:00",
+      "main_thread_id": "17941454406224996",
+      "sub_thread_id": null,
+      "image_url": "https://raw.githubusercontent.com/fluent93/threads-daily-english/master/images/day_115.png",
+      "answer_due_at": "2026-12-19T14:07:00+09:00",
+      "answer_thread_id": null,
+      "answer_detail_thread_id": null
     }
   ],
   "in_progress": null
