@@ -1,6 +1,6 @@
 {
-  "last_published_day": 116,
-  "last_published_at": "2026-12-20T08:07:19.993234+09:00",
+  "last_published_day": 117,
+  "last_published_at": "2026-12-21T08:07:29.028881+09:00",
   "history": [
     {
       "day": 1,
@@ -1393,6 +1393,17 @@
       "answer_thread_id": "18125235706754611",
       "answer_detail_thread_id": "18120989888621185",
       "answer_published_at": "2026-12-20T14:07:23.032332+09:00"
+    },
+    {
+      "day": 117,
+      "phrase": "Can I get you anything?",
+      "published_at": "2026-12-21T08:07:29.028881+09:00",
+      "main_thread_id": "18179004742460584",
+      "sub_thread_id": null,
+      "image_url": "https://raw.githubusercontent.com/fluent93/threads-daily-english/master/images/day_117.png",
+      "answer_due_at": "2026-12-21T14:07:00+09:00",
+      "answer_thread_id": null,
+      "answer_detail_thread_id": null
     }
   ],
   "in_progress": null
