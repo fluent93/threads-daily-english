@@ -1,6 +1,6 @@
 {
-  "last_published_day": 119,
-  "last_published_at": "2026-12-23T08:07:19.498762+09:00",
+  "last_published_day": 120,
+  "last_published_at": "2026-12-24T08:07:22.760475+09:00",
   "history": [
     {
       "day": 1,
@@ -1429,6 +1429,17 @@
       "answer_thread_id": "17898825804437281",
       "answer_detail_thread_id": "18127527839096258",
       "answer_published_at": "2026-12-23T14:07:19.044192+09:00"
+    },
+    {
+      "day": 120,
+      "phrase": "I'm glad you could make it.",
+      "published_at": "2026-12-24T08:07:22.760475+09:00",
+      "main_thread_id": "18133090420848861",
+      "sub_thread_id": null,
+      "image_url": "https://raw.githubusercontent.com/fluent93/threads-daily-english/master/images/day_120.png",
+      "answer_due_at": "2026-12-24T14:07:00+09:00",
+      "answer_thread_id": null,
+      "answer_detail_thread_id": null
     }
   ],
   "in_progress": null
