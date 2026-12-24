@@ -1,6 +1,6 @@
 {
-  "last_published_day": 120,
-  "last_published_at": "2026-12-24T08:07:22.760475+09:00",
+  "last_published_day": 121,
+  "last_published_at": "2026-12-25T08:07:34.586356+09:00",
   "history": [
     {
       "day": 1,
@@ -1441,6 +1441,17 @@
       "answer_thread_id": "17960548758288520",
       "answer_detail_thread_id": "17971549890250456",
       "answer_published_at": "2026-12-24T14:07:21.583184+09:00"
+    },
+    {
+      "day": 121,
+      "phrase": "I need a few days to recharge.",
+      "published_at": "2026-12-25T08:07:34.586356+09:00",
+      "main_thread_id": "17920197909603227",
+      "sub_thread_id": null,
+      "image_url": "https://raw.githubusercontent.com/fluent93/threads-daily-english/master/images/day_121.png",
+      "answer_due_at": "2026-12-25T14:07:00+09:00",
+      "answer_thread_id": null,
+      "answer_detail_thread_id": null
     }
   ],
   "in_progress": null
