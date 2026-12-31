@@ -1,6 +1,6 @@
 {
-  "last_published_day": 127,
-  "last_published_at": "2026-12-31T08:46:50.113769+09:00",
+  "last_published_day": 128,
+  "last_published_at": "2027-01-01T08:07:34.009442+09:00",
   "history": [
     {
       "day": 1,
@@ -1525,6 +1525,17 @@
       "answer_thread_id": "18085434758780424",
       "answer_detail_thread_id": "18164171905514555",
       "answer_published_at": "2026-12-31T14:07:17.141693+09:00"
+    },
+    {
+      "day": 128,
+      "phrase": "I want to get back on track.",
+      "published_at": "2027-01-01T08:07:34.009442+09:00",
+      "main_thread_id": "17937542835164427",
+      "sub_thread_id": null,
+      "image_url": "https://raw.githubusercontent.com/fluent93/threads-daily-english/master/images/day_128.png",
+      "answer_due_at": "2027-01-01T14:07:00+09:00",
+      "answer_thread_id": null,
+      "answer_detail_thread_id": null
     }
   ],
   "in_progress": null
