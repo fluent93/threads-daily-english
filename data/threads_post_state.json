@@ -1,6 +1,6 @@
 {
-  "last_published_day": 128,
-  "last_published_at": "2027-01-01T08:07:34.009442+09:00",
+  "last_published_day": 129,
+  "last_published_at": "2027-01-02T08:07:12.751412+09:00",
   "history": [
     {
       "day": 1,
@@ -1537,6 +1537,17 @@
       "answer_thread_id": "18111887576646441",
       "answer_detail_thread_id": "18179388946479809",
       "answer_published_at": "2027-01-01T14:07:21.606558+09:00"
+    },
+    {
+      "day": 129,
+      "phrase": "I'm setting realistic goals.",
+      "published_at": "2027-01-02T08:07:12.751412+09:00",
+      "main_thread_id": "18117038042223426",
+      "sub_thread_id": null,
+      "image_url": "https://raw.githubusercontent.com/fluent93/threads-daily-english/master/images/day_129.png",
+      "answer_due_at": "2027-01-02T14:07:00+09:00",
+      "answer_thread_id": null,
+      "answer_detail_thread_id": null
     }
   ],
   "in_progress": null
